@@ -13,7 +13,7 @@ A simple one-page Android app that shows:
 
 GitHub Actions publishes a rolling debug APK release at:
 
-- `https://github.com/SDNT8810/Robot_Simulator/releases/tag/android-sensor-dashboard-latest`
+- `https://github.com/SDNT8810/android-apps/releases/tag/android-sensor-dashboard-latest`
 
 and also uploads run artifacts named `sensor-dashboard-debug-apk`.
 
