@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sensor Dashboard</string>
+
+    <string name="title_status">Location + Environment</string>
+    <string name="title_rpy">Roll / Pitch / Yaw vs Time (deg)</string>
+    <string name="title_accel">Acceleration XYZ vs Time (m/s²)</string>
+    <string name="title_gyro">Gyroscope XYZ vs Time (rad/s)</string>
+    <string name="title_mag">Magnetometer XYZ vs Time (µT)</string>
+
+    <string name="lat_placeholder">Lat: --</string>
+    <string name="lon_placeholder">Lon: --</string>
+    <string name="pressure_placeholder">Pressure: -- hPa</string>
+    <string name="baro_alt_placeholder">Baro Alt: -- m</string>
+
+    <string name="lat_fmt">Lat: %.6f</string>
+    <string name="lon_fmt">Lon: %.6f</string>
+    <string name="pressure_fmt">Pressure: %.2f hPa</string>
+    <string name="baro_alt_fmt">Baro Alt: %.2f m</string>
+    <string name="permission_missing">Location permission not granted</string>
+</resources>
