@@ -11,11 +11,18 @@ A simple one-page Android app that shows:
 
 ## Build output
 
-GitHub Actions publishes a rolling debug APK release at:
+GitHub Actions now does both:
 
-- `https://github.com/SDNT8810/android-apps/releases/tag/android-sensor-dashboard-latest`
+- **Rolling latest debug APK** on push/manual trigger:
+  - `https://github.com/SDNT8810/android-apps/releases/tag/android-sensor-dashboard-latest`
+- **Release APK attachment** when you publish a GitHub Release tag:
+  - workflow builds `assembleRelease`
+  - generated APK is attached directly to that release
 
-and also uploads run artifacts named `sensor-dashboard-debug-apk`.
+It also uploads CI artifacts:
+
+- `sensor-dashboard-debug-apk` (debug builds)
+- `sensor-dashboard-release-apk` (release builds)
 
 ## Notes
 
