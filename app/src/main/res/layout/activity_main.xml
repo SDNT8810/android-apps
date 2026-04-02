@@ -8,85 +8,96 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="12dp">
+        android:padding="16dp">
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/title_status"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/textLat"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/lat_placeholder" />
-
-        <TextView
-            android:id="@+id/textLon"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/lon_placeholder" />
-
-        <TextView
-            android:id="@+id/textPressure"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/pressure_placeholder" />
-
-        <TextView
-            android:id="@+id/textBaroAltitude"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/baro_alt_placeholder" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="@string/title_rpy"
-            android:textStyle="bold" />
-
-        <com.github.mikephil.charting.charts.LineChart
-            android:id="@+id/chartRpy"
             android:layout_width="match_parent"
-            android:layout_height="220dp" />
-
-        <TextView
-            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="@string/title_accel"
+            android:text="@string/app_name"
+            android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
             android:textStyle="bold" />
 
-        <com.github.mikephil.charting.charts.LineChart
-            android:id="@+id/chartAccel"
+        <TextView
             android:layout_width="match_parent"
-            android:layout_height="220dp" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/intro_text" />
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="@string/title_gyro"
-            android:textStyle="bold" />
-
-        <com.github.mikephil.charting.charts.LineChart
-            android:id="@+id/chartGyro"
+            android:id="@+id/textSessionStatus"
             android:layout_width="match_parent"
-            android:layout_height="220dp" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/session_missing"
+            android:textStyle="bold" />
 
         <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/textMonitorStatus"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="@string/title_mag"
+            android:layout_marginTop="8dp"
+            android:text="@string/monitor_stopped" />
+
+        <TextView
+            android:id="@+id/textLastEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/no_events_yet" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/buttonOpenLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/open_bale_login" />
+
+            <Button
+                android:id="@+id/buttonReloadBale"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/reload_webview" />
+
+            <Button
+                android:id="@+id/buttonSaveSession"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/save_session_from_webview" />
+
+            <Button
+                android:id="@+id/buttonStartMonitoring"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/start_monitoring" />
+
+            <Button
+                android:id="@+id/buttonStopMonitoring"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/stop_monitoring" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/webview_hint"
             android:textStyle="bold" />
 
-        <com.github.mikephil.charting.charts.LineChart
-            android:id="@+id/chartMag"
+        <WebView
+            android:id="@+id/webBale"
             android:layout_width="match_parent"
-            android:layout_height="220dp" />
+            android:layout_height="640dp"
+            android:layout_marginTop="8dp" />
 
     </LinearLayout>
 </ScrollView>

@@ -1,20 +1,32 @@
 <resources>
-    <string name="app_name">Sensor Dashboard</string>
-
-    <string name="title_status">Location + Environment</string>
-    <string name="title_rpy">Roll / Pitch / Yaw vs Time (deg)</string>
-    <string name="title_accel">Acceleration XYZ vs Time (m/s²)</string>
-    <string name="title_gyro">Gyroscope XYZ vs Time (rad/s)</string>
-    <string name="title_mag">Magnetometer XYZ vs Time (µT)</string>
-
-    <string name="lat_placeholder">Lat: --</string>
-    <string name="lon_placeholder">Lon: --</string>
-    <string name="pressure_placeholder">Pressure: -- hPa</string>
-    <string name="baro_alt_placeholder">Baro Alt: -- m</string>
-
-    <string name="lat_fmt">Lat: %.6f</string>
-    <string name="lon_fmt">Lon: %.6f</string>
-    <string name="pressure_fmt">Pressure: %.2f hPa</string>
-    <string name="baro_alt_fmt">Baro Alt: %.2f m</string>
-    <string name="permission_missing">Location permission not granted</string>
+    <string name="app_name">Bale Notifier</string>
+    <string name="intro_text">Log into Bale in the embedded web app, save the detected session, then start the foreground monitor. The monitor polls Bale in the background and shows Android notifications for new unread activity and calls.</string>
+    <string name="session_missing">Bale session: not detected yet</string>
+    <string name="session_ready">Bale session: ready</string>
+    <string name="monitor_running">Monitor: running in foreground</string>
+    <string name="monitor_stopped">Monitor: stopped</string>
+    <string name="no_events_yet">Last event: none yet</string>
+    <string name="open_bale_login">Open Bale web login</string>
+    <string name="reload_webview">Reload Bale web app</string>
+    <string name="save_session_from_webview">Save session from WebView</string>
+    <string name="start_monitoring">Start background monitoring</string>
+    <string name="stop_monitoring">Stop monitoring</string>
+    <string name="webview_hint">Bale WebView</string>
+    <string name="toast_login_first">Please log into Bale in the embedded web page first.</string>
+    <string name="toast_session_saved">Bale session saved.</string>
+    <string name="toast_session_missing">Could not find Bale access token yet. Finish logging in first.</string>
+    <string name="toast_notifications_denied">Notification permission denied. Monitoring can still run, but alerts may be hidden.</string>
+    <string name="toast_monitor_started">Bale monitor started.</string>
+    <string name="toast_monitor_stopped">Bale monitor stopped.</string>
+    <string name="last_event_fmt">Last event: %1$s</string>
+    <string name="service_waiting_for_login">Waiting for Bale login</string>
+    <string name="service_monitoring_fmt">Monitoring Bale every %1$d seconds</string>
+    <string name="service_error_fmt">Monitor error: %1$s</string>
+    <string name="notification_channel_service_name">Bale monitor service</string>
+    <string name="notification_channel_service_desc">Persistent foreground status for Bale monitoring</string>
+    <string name="notification_channel_events_name">Bale alerts</string>
+    <string name="notification_channel_events_desc">Unread Bale messages and call alerts</string>
+    <string name="foreground_title">Bale Notifier is active</string>
+    <string name="stop_action">Stop</string>
+    <string name="baseline_ready">Baseline ready. Existing unread items ignored.</string>
 </resources>

@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SensorDashboard"
+rootProject.name = "BaleNotifier"
 include(":app")

@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.sdnt.sensordashboard"
+    namespace = "com.sdnt.balenotifier"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.sdnt.sensordashboard"
+        applicationId = "com.sdnt.balenotifier"
         minSdk = 26
         targetSdk = 34
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
     }
 
     buildTypes {
@@ -40,6 +40,6 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.google.android.material:material:1.12.0")
     implementation("androidx.activity:activity-ktx:1.9.2")
-
-    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
 }
