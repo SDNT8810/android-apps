@@ -91,11 +91,11 @@ jobs:
 
       - name: Publish rolling latest debug release
         if: github.event_name != 'release'
-        uses: ncipollo/release-action@v1
+        uses: softprops/action-gh-release@v2
         with:
-          tag: android-bale-notifier-latest
+          tag_name: android-bale-notifier-latest
           name: Android Bale Notifier (latest debug)
-          allowUpdates: true
-          replacesArtifacts: true
-          artifacts: ${{ steps.apk.outputs.path }}
-          artifactErrorsFailBuild: true
+          prerelease: true
+          make_latest: false
+          files: ${{ steps.apk.outputs.path }}
+          fail_on_unmatched_files: true
