@@ -1,0 +1,268 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00100010001000100010001 /* SensorDashboardiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100020001000100010001 /* SensorDashboardiOSApp.swift */; };
+		A00100030001000100010001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100040001000100010001 /* ContentView.swift */; };
+		A00100050001000100010001 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00100060001000100010001 /* DashboardViewModel.swift */; };
+		A00100070001000100010001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A00100080001000100010001 /* Assets.xcassets */; };
+		A00100090001000100010001 /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00100100001000100010001 /* CoreLocation.framework */; };
+		A00100110001000100010001 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00100120001000100010001 /* CoreMotion.framework */; };
+		A00100130001000100010001 /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A00100140001000100010001 /* Charts.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00100000001000100010001 /* SensorDashboardiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SensorDashboardiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00100020001000100010001 /* SensorDashboardiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorDashboardiOSApp.swift; sourceTree = "<group>"; };
+		A00100040001000100010001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A00100060001000100010001 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		A00100080001000100010001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A00100150001000100010001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A00100100001000100010001 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		A00100120001000100010001 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		A00100140001000100010001 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00100160001000100010001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100090001000100010001 /* CoreLocation.framework in Frameworks */,
+				A00100110001000100010001 /* CoreMotion.framework in Frameworks */,
+				A00100130001000100010001 /* Charts.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00100170001000100010001 = {
+			isa = PBXGroup;
+			children = (
+				A00100180001000100010001 /* SensorDashboardiOS */,
+				A00100190001000100010001 /* Frameworks */,
+				A00100200001000100010001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00100180001000100010001 /* SensorDashboardiOS */ = {
+			isa = PBXGroup;
+			path = SensorDashboardiOS;
+			sourceTree = "<group>";
+			children = (
+				A00100020001000100010001 /* SensorDashboardiOSApp.swift */,
+				A00100040001000100010001 /* ContentView.swift */,
+				A00100060001000100010001 /* DashboardViewModel.swift */,
+				A00100080001000100010001 /* Assets.xcassets */,
+				A00100150001000100010001 /* Info.plist */,
+			);
+		};
+		A00100190001000100010001 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A00100140001000100010001 /* Charts.framework */,
+				A00100100001000100010001 /* CoreLocation.framework */,
+				A00100120001000100010001 /* CoreMotion.framework */,
+			);
+			sourceTree = "<group>";
+		};
+		A00100200001000100010001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00100000001000100010001 /* SensorDashboardiOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00100210001000100010001 /* SensorDashboardiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00100250001000100010001 /* Build configuration list for PBXNativeTarget "SensorDashboardiOS" */;
+			buildPhases = (
+				A00100220001000100010001 /* Sources */,
+				A00100160001000100010001 /* Frameworks */,
+				A00100230001000100010001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SensorDashboardiOS;
+			productName = SensorDashboardiOS;
+			productReference = A00100000001000100010001 /* SensorDashboardiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00100240001000100010001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A00100210001000100010001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A00100260001000100010001 /* Build configuration list for PBXProject "SensorDashboardiOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00100170001000100010001;
+			productRefGroup = A00100200001000100010001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00100210001000100010001 /* SensorDashboardiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00100230001000100010001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100070001000100010001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00100220001000100010001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00100030001000100010001 /* ContentView.swift in Sources */,
+				A00100050001000100010001 /* DashboardViewModel.swift in Sources */,
+				A00100010001000100010001 /* SensorDashboardiOSApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00100270001000100010001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A00100280001000100010001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A00100290001000100010001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SensorDashboardiOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sdnt.sensordashboard.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00100300001000100010001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SensorDashboardiOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sdnt.sensordashboard.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00100250001000100010001 /* Build configuration list for PBXNativeTarget "SensorDashboardiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00100290001000100010001 /* Debug */,
+				A00100300001000100010001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00100260001000100010001 /* Build configuration list for PBXProject "SensorDashboardiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00100270001000100010001 /* Debug */,
+				A00100280001000100010001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00100240001000100010001 /* Project object */;
+}
